@@ -2,7 +2,7 @@
 
   <!-- Badge Header -->
   <a href="https://github.com/NOJAVAN">
-    <img src="./assets/logo.png" alt="NOJAVAN" />
+    <img src="../assets/logo.png" alt="NOJAVAN" width=400 />
   </a>
 
   <br /><br />
